@@ -1,0 +1,79 @@
+# Fixed terms. use: always say it like this. avoid: words the check reports. note: help for translators.
+# Correct this file when a word is wrong, then run `translate <language> --fix`.
+terms:
+    ride:
+        use: رحلة
+        note: "Feminine; plural رحلات. Verb: «ابدأ الرحلة» / «أنهِ الرحلة»."
+    bike:
+        use: دراجة
+        avoid:
+            - دراجة نارية
+            - الدراجة النارية
+            - دراجات نارية
+            - الدراجات النارية
+            - بسكليت
+            - البسكليت
+            - بسكلتة
+        note: Feminine; plural دراجات.
+    station:
+        use: محطة
+        note: Feminine; plural محطات.
+    dock:
+        use: موقف
+        avoid:
+            - حوض السفن
+            - رصيف الميناء
+            - قفص الاتهام
+        note: Masculine; plural مواقف. One slot only; the whole location is محطة.
+    unlock:
+        use: فتح القفل
+        avoid:
+            - إلغاء القفل
+            - إلغاء قفل
+            - الغاء القفل
+            - إلغاء تأمين
+            - إلغاء التأمين
+        note: "Button: «افتح القفل»."
+    pause:
+        use: إيقاف مؤقت
+        note: "Button: «إيقاف مؤقت». Make clear that time is still charged."
+    hold:
+        use: حجز
+        note: "Button: «احجز». Duration: «لمدة 10 دقائق». Not a long press."
+    plan:
+        use: باقة
+        note: Feminine; plural باقات.
+    monthly pass:
+        use: اشتراك شهري
+        avoid:
+            - تصريح شهري
+            - التصريح الشهري
+            - جواز مرور شهري
+            - ممر شهري
+            - الممر الشهري
+            - تمريرة شهرية
+            - التمريرة الشهرية
+        note: Masculine; plural اشتراكات شهرية.
+    pay as you go:
+        use: الدفع حسب الاستخدام
+        avoid:
+            - ادفع وأنت تذهب
+            - ادفع كما تذهب
+            - الدفع أثناء الذهاب
+            - ادفع أثناء التنقل
+            - ادفع كلما ذهبت
+        note: "State that billing is per started half hour: «عن كل نصف ساعة أو جزء منها»."
+    code:
+        use: رمز QR
+        avoid:
+            - شفرة
+            - الشفرة
+            - شيفرة
+            - الشيفرة
+        note: Masculine. «امسح رمز QR».
+    bike number:
+        use: رقم الدراجة
+        avoid:
+            - عدد الدراجة
+            - رقم الدراجة النارية
+        note: «أدخل رقم الدراجة».

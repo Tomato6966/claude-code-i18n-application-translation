@@ -1,0 +1,12 @@
+card:
+  source: eb0d9b99
+  state: machine
+  value: Tu tarjeta fue rechazada. No se ha cobrado nada.
+offline:
+  source: 9d5e2159
+  state: machine
+  value: Sin conexión. Enviaremos esto en cuanto vuelvas a tener conexión.
+location:
+  source: 83664edf
+  state: machine
+  value: Activa la ubicación para ver las estaciones cerca de ti.

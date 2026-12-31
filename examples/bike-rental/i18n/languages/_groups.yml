@@ -1,0 +1,24 @@
+# Texts that belong together. They are translated in one call, and "context" is told to the translator.
+# Correct this file whenever something is in the wrong place. `learn --force` writes it anew.
+map-and-app:
+  context: The map and station details riders use to find a bike before a ride, plus the main navigation labels and
+    app-wide error messages (payment, offline, location).
+  files:
+    - nav/_index
+    - map/_index
+    - map/station
+    - errors/_index
+ride:
+  context: "The flow a rider follows on the street, often in a hurry: unlocking a bike, riding and pausing, then docking
+    it and seeing the cost."
+  files:
+    - ride/unlock
+    - ride/active
+    - ride/end
+plans:
+  context: The screen where riders compare and choose how to pay (pay as you go or monthly pass) and see when a cancelled
+    pass ends.
+  files:
+    - plans/_index
+    - plans/monthly
+    - plans/payg

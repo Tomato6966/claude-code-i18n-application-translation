@@ -1,0 +1,16 @@
+map:
+  source: be176b00
+  state: machine
+  value: マップ
+rides:
+  source: 48223ab7
+  state: machine
+  value: 利用履歴
+plans:
+  source: dfe8b2f0
+  state: machine
+  value: 料金プラン
+help:
+  source: b79cac92
+  state: machine
+  value: ヘルプ

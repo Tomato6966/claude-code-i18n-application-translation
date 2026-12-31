@@ -1,0 +1,16 @@
+title:
+  source: 8f47bd0f
+  state: machine
+  value: Desbloquear tu bici
+scan:
+  source: 8f546bb5
+  state: machine
+  value: Escanea el código del manillar o escribe el número de bici.
+button:
+  source: 4ac709aa
+  state: machine
+  value: Desbloquear
+failed:
+  source: c79c049b
+  state: machine
+  value: La bici n.º {{number}} no se ha abierto. Inténtalo de nuevo o coge otra.

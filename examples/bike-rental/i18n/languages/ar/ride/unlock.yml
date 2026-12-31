@@ -1,0 +1,16 @@
+title:
+  source: 8f47bd0f
+  state: machine
+  value: فتح قفل دراجتك
+scan:
+  source: 8f546bb5
+  state: machine
+  value: امسح رمز QR الموجود على المقود، أو أدخل رقم الدراجة.
+button:
+  source: 4ac709aa
+  state: machine
+  value: افتح القفل
+failed:
+  source: c79c049b
+  state: machine
+  value: لم تُفتح الدراجة رقم {{number}}. حاول مرة أخرى، أو اختر دراجة أخرى.

@@ -1,0 +1,8 @@
+search:
+  source: bf614863
+  state: machine
+  value: Wo möchtest du starten?
+reserve:
+  source: dab60765
+  state: machine
+  value: 10 Min. reservieren

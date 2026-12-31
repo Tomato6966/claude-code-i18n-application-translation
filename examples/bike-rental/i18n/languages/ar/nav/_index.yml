@@ -1,0 +1,16 @@
+map:
+  source: be176b00
+  state: machine
+  value: الخريطة
+rides:
+  source: 48223ab7
+  state: machine
+  value: رحلاتي
+plans:
+  source: dfe8b2f0
+  state: machine
+  value: الباقات
+help:
+  source: b79cac92
+  state: machine
+  value: المساعدة

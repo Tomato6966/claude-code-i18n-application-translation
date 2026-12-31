@@ -1,0 +1,12 @@
+card:
+  source: eb0d9b99
+  state: machine
+  value: Deine Karte wurde abgelehnt. Es wurde nichts abgebucht.
+offline:
+  source: 9d5e2159
+  state: machine
+  value: Du bist offline. Wir senden dies, sobald du wieder online bist.
+location:
+  source: 83664edf
+  state: machine
+  value: Schalte den Standort ein, um Stationen in deiner Nähe zu sehen.

@@ -1,0 +1,97 @@
+# Fixed terms. use: always say it like this. avoid: words the check reports. note: help for translators.
+# Correct this file when a word is wrong, then run `translate <language> --fix`.
+terms:
+    ride:
+        use: Fahrt
+        avoid:
+            - Ritt
+            - Ritte
+            - Ausritt
+        note: "Feminine, pl. Fahrten. Verb: fahren; 'Fahrt starten / beenden'."
+    bike:
+        use: Rad
+        avoid:
+            - Motorrad
+            - Motorrads
+            - Motorräder
+            - Veloziped
+        note: Neuter, pl. Räder. 'Fahrrad' is fine in running text; 'Bike' only in brand names.
+    station:
+        use: Station
+        avoid:
+            - Bahnhof
+            - Bahnhofs
+            - Bahnhöfe
+            - Haltestelle
+            - Haltestellen
+        note: Feminine, pl. Stationen. If a text means a real train station as a landmark, check the avoid list with the lead.
+    dock:
+        use: Dock
+        avoid:
+            - Anlegestelle
+            - Anlegestellen
+            - Kai
+            - Trockendock
+        note: "Neuter, pl. Docks. Verb for returning: 'ins Dock stellen'."
+    unlock:
+        use: entsperren
+        avoid:
+            - freischalten
+            - freizuschalten
+            - freigeschaltet
+            - aufschließen
+            - aufzuschließen
+            - aufgeschlossen
+        note: "'Rad entsperren'; participle 'entsperrt'. Noun: Entsperren."
+    pause:
+        use: Pause
+        avoid:
+            - Unterbrechung
+            - Unterbrechungen
+        note: "Feminine. Button: 'Pausieren'; resume: 'Weiterfahren'. Make clear time is still charged."
+    hold:
+        use: reservieren
+        avoid:
+            - gedrückt halten
+            - Warteschleife
+        note: "Noun: Reservierung (feminine). '10 Min. reserviert'."
+    plan:
+        use: Tarif
+        avoid:
+            - Bauplan
+            - Fahrplan
+            - Fahrplans
+            - Fahrpläne
+        note: Masculine, pl. Tarife.
+    monthly pass:
+        use: Monatsabo
+        avoid:
+            - Monatspass
+            - Monatspasses
+            - Monatspässe
+        note: Neuter, pl. Monatsabos.
+    pay as you go:
+        use: Ohne Abo
+        avoid:
+            - Zahle wie du gehst
+            - Bezahlen wie Sie gehen
+            - Pay-as-you-go
+        note: Tariff name. Explain as 'Abrechnung je angefangene halbe Stunde'.
+    code:
+        use: QR-Code
+        avoid:
+            - Strichcode
+            - Strichcodes
+            - Barcode
+            - Barcodes
+            - Kodex
+        note: Masculine, pl. QR-Codes. 'Code' alone is fine after first mention.
+    bike number:
+        use: Radnummer
+        avoid:
+            - Fahrradnummer
+            - Fahrradnummern
+            - Bike-Nummer
+            - Bikenummer
+            - Rad Nummer
+        note: Feminine, pl. Radnummern.

@@ -1,0 +1,16 @@
+title:
+  source: 8f47bd0f
+  state: machine
+  value: Rad entsperren
+scan:
+  source: 8f546bb5
+  state: machine
+  value: Scanne den QR-Code am Lenker oder gib die Radnummer ein.
+button:
+  source: 4ac709aa
+  state: machine
+  value: Entsperren
+failed:
+  source: c79c049b
+  state: machine
+  value: Rad {{number}} ließ sich nicht entsperren. Versuch es noch einmal oder nimm ein anderes Rad.

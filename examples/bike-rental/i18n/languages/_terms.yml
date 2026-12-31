@@ -1,0 +1,14 @@
+# Words that must be translated the same way everywhere, and what they mean in this app.
+# Every new language gets one fixed translation per word (languages/<code>/_glossary.yml).
+ride: one bike rental trip, from unlocking to docking (noun and verb)
+bike: the rental bicycle
+station: fixed street location with docks where bikes are picked up and returned
+dock: single slot at a station that locks one bike
+unlock: release a bike from its lock or dock to start a ride
+pause: temporary stop during a ride; time is still charged
+hold: reserve for a short time (10 minutes), not press and hold
+plan: pricing option the rider chooses
+monthly pass: subscription billed each month with included minutes per ride
+pay as you go: plan without subscription, charged per started half hour
+code: scannable code on the handlebar that identifies the bike
+bike number: number identifying a bike, typed instead of scanning

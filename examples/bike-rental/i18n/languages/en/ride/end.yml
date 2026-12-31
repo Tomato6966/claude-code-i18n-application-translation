@@ -1,0 +1,4 @@
+title: Ride finished
+summary: <b>{{distance}} km</b> in {{minutes}} min. You paid {{price}}.
+lock: Push the bike into a dock until the light turns green.
+report: Something broken? Tell us

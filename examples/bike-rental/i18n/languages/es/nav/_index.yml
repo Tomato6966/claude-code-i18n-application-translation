@@ -1,0 +1,16 @@
+map:
+  source: be176b00
+  state: machine
+  value: Mapa
+rides:
+  source: 48223ab7
+  state: machine
+  value: Mis viajes
+plans:
+  source: dfe8b2f0
+  state: machine
+  value: Planes
+help:
+  source: b79cac92
+  state: machine
+  value: Ayuda

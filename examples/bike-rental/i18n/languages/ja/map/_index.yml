@@ -1,0 +1,8 @@
+search:
+  source: bf614863
+  state: machine
+  value: どこから利用を開始しますか？
+reserve:
+  source: dab60765
+  state: machine
+  value: 10分間予約

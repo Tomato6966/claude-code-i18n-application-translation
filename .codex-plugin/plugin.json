@@ -1,0 +1,21 @@
+{
+    "name": "i18n-translate",
+    "version": "1.0.0",
+    "description": "Translate the JSON language files of your app with a small, cheap model, check them, and review them in a local dashboard",
+    "author": {
+        "name": "Tomato6966",
+        "url": "https://github.com/Tomato6966"
+    },
+    "homepage": "https://github.com/Tomato6966/claude-code-i18n-application-translation",
+    "repository": "https://github.com/Tomato6966/claude-code-i18n-application-translation",
+    "license": "MIT",
+    "keywords": [
+        "i18n",
+        "localization",
+        "translation",
+        "i18next",
+        "next-intl",
+        "vue-i18n"
+    ],
+    "skills": "./skills"
+}

@@ -1,0 +1,83 @@
+# Fixed terms. use: always say it like this. avoid: words the check reports. note: help for translators.
+# Correct this file when a word is wrong, then run `translate <language> --fix`.
+terms:
+    ride:
+        use: 利用
+        avoid:
+            - 騎乗
+        note: "Verb: 利用する. Start/end: 利用開始, 利用終了."
+    bike:
+        use: 自転車
+        avoid:
+            - オートバイ
+            - 単車
+            - 原付
+            - バイクを
+            - バイクは
+            - バイクが
+        note: "バイク suggests a motorcycle. Counter: 台."
+    station:
+        use: ポート
+        avoid:
+            - 停留所
+            - 停車場
+        note: 駅 means a train station only.
+    dock:
+        use: ラック
+        avoid:
+            - ドック
+            - 波止場
+            - 埠頭
+            - 船渠
+        note: One slot. Count empty ones as 空きラック{count}台分.
+    unlock:
+        use: 解錠
+        avoid:
+            - 開錠
+            - アンロック
+            - 解鍵
+        note: "Verb: 解錠する. Opposite: 施錠する."
+    pause:
+        use: 一時駐輪
+        avoid:
+            - ポーズ
+        note: "Make clear that charges continue: 一時駐輪中も料金がかかります. 一時停止 is for traffic rules."
+    hold:
+        use: 予約
+        avoid:
+            - ホールド
+            - 取り置き
+            - 取置き
+        note: "10-minute reservation: 10分間予約."
+    plan:
+        use: 料金プラン
+        avoid:
+            - 料金計画
+        note: プラン alone is fine where space is tight.
+    monthly pass:
+        use: 月額パス
+        avoid:
+            - 月間パス
+            - マンスリーパス
+            - 月極
+            - 月決め
+        note: "Billed monthly. Included time: 1回{minutes}分まで."
+    pay as you go:
+        use: 都度払い
+        avoid:
+            - 出来高払い
+            - 従量課金
+        note: "Charged per started half hour: 30分ごと（30分未満は切り上げ）."
+    code:
+        use: QRコード
+        avoid:
+            - バーコード
+        note: "Scan: QRコードを読み取る. Location: ハンドル."
+    bike number:
+        use: 自転車番号
+        avoid:
+            - バイク番号
+            - バイクナンバー
+            - 自転車ナンバー
+            - 車両ナンバー
+        note: "Typed instead of scanning: 番号を入力."

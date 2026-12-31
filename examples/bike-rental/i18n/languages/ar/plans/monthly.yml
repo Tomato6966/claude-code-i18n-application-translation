@@ -1,0 +1,12 @@
+name:
+  source: e628df1c
+  state: machine
+  value: الاشتراك الشهري
+price:
+  source: eb252b22
+  state: machine
+  value: "{{price}} شهريًا، وأول 30 دقيقة من كل رحلة مشمولة"
+cancel:
+  source: eccf31e9
+  state: machine
+  value: الإلغاء متاح في أي وقت. يبقى اشتراكك ساريًا حتى {{date}}.

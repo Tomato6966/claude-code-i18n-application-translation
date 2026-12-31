@@ -1,0 +1,12 @@
+card:
+  source: eb0d9b99
+  state: machine
+  value: رُفضت بطاقتك. لم نخصم أي مبلغ.
+offline:
+  source: 9d5e2159
+  state: machine
+  value: أنت غير متصل بالإنترنت. سنرسل هذا فور عودة الاتصال.
+location:
+  source: 83664edf
+  state: machine
+  value: فعّل الموقع الجغرافي لترى المحطات القريبة منك.

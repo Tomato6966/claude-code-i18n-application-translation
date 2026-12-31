@@ -1,0 +1,79 @@
+# Fixed terms. use: always say it like this. avoid: words the check reports. note: help for translators.
+# Correct this file when a word is wrong, then run `translate <language> --fix`.
+terms:
+    ride:
+        use: viaje (noun); viajar / moverte en bici (verb)
+        avoid:
+            - cabalgata
+            - cabalgar
+            - cabalga
+            - paseo a caballo
+            - montura
+        note: "Masculine: el viaje. «Start ride» = «Empezar viaje»."
+    bike:
+        use: bici
+        avoid:
+            - motocicleta
+            - motocicletas
+        note: "Feminine: la bici, las bicis."
+    station:
+        use: estación
+        avoid:
+            - emisora
+            - emisoras
+        note: "Feminine: la estación, las estaciones."
+    dock:
+        use: anclaje
+        avoid:
+            - muelle
+            - muelles
+            - dársena
+            - dársenas
+        note: "Masculine: el anclaje. The verb is «anclar»."
+    unlock:
+        use: desbloquear
+        avoid:
+            - desatrancar
+            - desatranca
+            - abrir el candado digital
+        note: "Noun: desbloqueo."
+    pause:
+        use: pausa (noun); pausar (verb)
+        note: «Viaje en pausa». Make clear that time is still charged.
+    hold:
+        use: reservar (verb); reserva (noun)
+        avoid:
+            - mantén pulsado para reservar
+            - sostener
+            - sostén
+            - sujetar la bici
+        note: «Reservar 10 min». Not the press-and-hold gesture.
+    plan:
+        use: plan
+        avoid:
+            - planos
+        note: "Masculine: el plan, los planes. Means the pricing option."
+    monthly pass:
+        use: pase mensual
+        avoid:
+            - paso mensual
+            - pasaporte mensual
+            - contraseña mensual
+        note: "Masculine: el pase mensual."
+    pay as you go:
+        use: pago por uso
+        avoid:
+            - paga como vas
+            - pague sobre la marcha
+            - paga según andas
+            - pagar mientras vas
+        note: "Billed per started half hour: «por cada media hora iniciada»."
+    code:
+        use: código QR
+        note: Masculine. «Código» alone once the context is clear.
+    bike number:
+        use: número de bici
+        avoid:
+            - matrícula de la bici
+            - número de motocicleta
+        note: "Short form in running text: «Bici n.º {number}»."

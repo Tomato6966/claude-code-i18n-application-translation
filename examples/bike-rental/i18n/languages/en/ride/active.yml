@@ -1,0 +1,4 @@
+title: You are riding
+time: "{{minutes}} min so far"
+pause: Pause ride
+note: The clock keeps running during a pause.

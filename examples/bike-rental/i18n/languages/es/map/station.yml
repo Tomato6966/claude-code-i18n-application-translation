@@ -1,0 +1,20 @@
+free_one:
+  source: 06320ed2
+  state: machine
+  value: "{{count}} bici libre"
+free_other:
+  source: dea63866
+  state: machine
+  value: "{{count}} bicis libres"
+docks:
+  source: 54c7950e
+  state: machine
+  value: "{{count}} anclajes libres"
+empty:
+  source: 86e689d1
+  state: machine
+  value: No hay bicis aquí ahora mismo. La siguiente estación está a {{distance}}.
+closed:
+  source: 14e5dc7b
+  state: machine
+  value: Estación cerrada hasta las {{time}}

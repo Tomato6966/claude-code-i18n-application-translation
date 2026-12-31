@@ -1,0 +1,16 @@
+title:
+  source: c15bc6b7
+  state: machine
+  value: انتهت الرحلة
+summary:
+  source: c686de48
+  state: machine
+  value: "المسافة: <b>{{distance}} كم</b>، المدة بالدقائق: {{minutes}}. دفعتَ {{price}}."
+lock:
+  source: 6c04819d
+  state: machine
+  value: ادفع الدراجة إلى داخل موقف حتى يتحول الضوء إلى الأخضر.
+report:
+  source: a6acfb2d
+  state: machine
+  value: هل هناك عطل؟ أخبرنا

@@ -1,0 +1,16 @@
+title:
+  source: d617e680
+  state: machine
+  value: 利用中です
+time:
+  source: "82755263"
+  state: machine
+  value: 利用開始から{{minutes}}分経過
+pause:
+  source: 2f79e737
+  state: machine
+  value: 一時駐輪する
+note:
+  source: 5681cf19
+  state: machine
+  value: 一時駐輪中も料金がかかります。

@@ -1,0 +1,16 @@
+title:
+  source: c15bc6b7
+  state: machine
+  value: Fahrt beendet
+summary:
+  source: c686de48
+  state: machine
+  value: <b>{{distance}} km</b> in {{minutes}} Min. Du hast {{price}} bezahlt.
+lock:
+  source: 6c04819d
+  state: machine
+  value: Stell das Rad ins Dock, bis das Licht grün leuchtet.
+report:
+  source: a6acfb2d
+  state: machine
+  value: Etwas kaputt? Melde es uns

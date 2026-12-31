@@ -1,0 +1,12 @@
+{
+    "name": "tomato-i18n",
+    "owner": { "name": "Tomato6966" },
+    "metadata": { "description": "Translate apps with AI and review the result" },
+    "plugins": [
+        {
+            "name": "i18n-translate",
+            "source": "./",
+            "description": "Translate the JSON language files of your app with a small, cheap model, check them, and review them in a local dashboard"
+        }
+    ]
+}

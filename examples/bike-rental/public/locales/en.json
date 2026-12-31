@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "map": "Map",
+    "rides": "My rides",
+    "plans": "Plans",
+    "help": "Help"
+  },
+  "map": {
+    "search": "Where do you want to start?",
+    "station": {
+      "free_one": "{{count}} bike free",
+      "free_other": "{{count}} bikes free",
+      "docks": "{{count}} open docks",
+      "empty": "No bikes here right now. The next station is {{distance}} away.",
+      "closed": "Station closed until {{time}}"
+    },
+    "reserve": "Hold for 10 min"
+  },
+  "ride": {
+    "unlock": {
+      "title": "Unlock your bike",
+      "scan": "Scan the code on the handlebar or type the bike number.",
+      "button": "Unlock",
+      "failed": "Bike {{number}} did not open. Try again or take another one."
+    },
+    "active": {
+      "title": "You are riding",
+      "time": "{{minutes}} min so far",
+      "pause": "Pause ride",
+      "note": "The clock keeps running during a pause."
+    },
+    "end": {
+      "title": "Ride finished",
+      "summary": "<b>{{distance}} km</b> in {{minutes}} min. You paid {{price}}.",
+      "lock": "Push the bike into a dock until the light turns green.",
+      "report": "Something broken? Tell us"
+    }
+  },
+  "plans": {
+    "title": "Pick a plan",
+    "payg": {
+      "name": "Pay as you go",
+      "price": "{{price}} per started half hour"
+    },
+    "monthly": {
+      "name": "Monthly pass",
+      "price": "{{price}} a month, first 30 minutes of every ride included",
+      "cancel": "Cancel any time. Your pass runs until {{date}}."
+    }
+  },
+  "errors": {
+    "card": "Your card was declined. Nothing was charged.",
+    "offline": "You are offline. We will send this as soon as you are back.",
+    "location": "Turn on location to see stations near you."
+  }
+}

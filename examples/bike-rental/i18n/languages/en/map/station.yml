@@ -1,0 +1,5 @@
+free_one: "{{count}} bike free"
+free_other: "{{count}} bikes free"
+docks: "{{count}} open docks"
+empty: No bikes here right now. The next station is {{distance}} away.
+closed: Station closed until {{time}}

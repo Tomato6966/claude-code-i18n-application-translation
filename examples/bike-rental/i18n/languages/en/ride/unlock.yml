@@ -1,0 +1,4 @@
+title: Unlock your bike
+scan: Scan the code on the handlebar or type the bike number.
+button: Unlock
+failed: Bike {{number}} did not open. Try again or take another one.

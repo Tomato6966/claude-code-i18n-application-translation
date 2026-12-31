@@ -1,0 +1,16 @@
+title:
+  source: c15bc6b7
+  state: machine
+  value: Viaje terminado
+summary:
+  source: c686de48
+  state: machine
+  value: <b>{{distance}} km</b> en {{minutes}} min. Has pagado {{price}}.
+lock:
+  source: 6c04819d
+  state: machine
+  value: Empuja la bici en un anclaje hasta que la luz se ponga verde.
+report:
+  source: a6acfb2d
+  state: machine
+  value: ¿Algo roto? Cuéntanoslo

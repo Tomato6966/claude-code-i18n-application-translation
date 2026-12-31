@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "map": "Karte",
+    "rides": "Meine Fahrten",
+    "plans": "Tarife",
+    "help": "Hilfe"
+  },
+  "map": {
+    "search": "Wo möchtest du starten?",
+    "station": {
+      "free_one": "{{count}} Rad frei",
+      "free_other": "{{count}} Räder frei",
+      "docks": "{{count}} freie Docks",
+      "empty": "Hier sind gerade keine Räder verfügbar. Die nächste Station ist {{distance}} entfernt.",
+      "closed": "Station geschlossen bis {{time}}"
+    },
+    "reserve": "10 Min. reservieren"
+  },
+  "ride": {
+    "unlock": {
+      "title": "Rad entsperren",
+      "scan": "Scanne den QR-Code am Lenker oder gib die Radnummer ein.",
+      "button": "Entsperren",
+      "failed": "Rad {{number}} ließ sich nicht entsperren. Versuch es noch einmal oder nimm ein anderes Rad."
+    },
+    "active": {
+      "title": "Du fährst gerade",
+      "time": "{{minutes}} Min. bisher",
+      "pause": "Pausieren",
+      "note": "Während der Pause läuft die Zeit weiter."
+    },
+    "end": {
+      "title": "Fahrt beendet",
+      "summary": "<b>{{distance}} km</b> in {{minutes}} Min. Du hast {{price}} bezahlt.",
+      "lock": "Stell das Rad ins Dock, bis das Licht grün leuchtet.",
+      "report": "Etwas kaputt? Melde es uns"
+    }
+  },
+  "plans": {
+    "title": "Tarif wählen",
+    "payg": {
+      "name": "Ohne Abo",
+      "price": "{{price}} pro angefangene halbe Stunde"
+    },
+    "monthly": {
+      "name": "Monatsabo",
+      "price": "{{price}} im Monat, die ersten 30 Minuten jeder Fahrt sind inklusive",
+      "cancel": "Jederzeit kündbar. Dein Abo läuft bis {{date}}."
+    }
+  },
+  "errors": {
+    "card": "Deine Karte wurde abgelehnt. Es wurde nichts abgebucht.",
+    "offline": "Du bist offline. Wir senden dies, sobald du wieder online bist.",
+    "location": "Schalte den Standort ein, um Stationen in deiner Nähe zu sehen."
+  }
+}

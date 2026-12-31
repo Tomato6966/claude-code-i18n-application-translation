@@ -1,0 +1,12 @@
+card:
+  source: eb0d9b99
+  state: machine
+  value: お支払いカードが承認されませんでした。料金は請求されていません。
+offline:
+  source: 9d5e2159
+  state: machine
+  value: オフラインです。接続が回復し次第、送信します。
+location:
+  source: 83664edf
+  state: machine
+  value: 近くのポートを表示するには、位置情報をオンにしてください。

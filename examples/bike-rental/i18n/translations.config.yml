@@ -1,0 +1,37 @@
+# app: what the translator is told. "description" completes the sentence "<name> is ...". Say what the app does and for whom:
+#      this improves every translation. "keep" lists names that are never translated, "rules" extra instructions.
+# placeholders: single {name} | double {{name}} | icu {n, plural, ...} | percent %s %(name)s %{name}
+# engine: claude | codex | opencode | antigravity
+# All options: https://github.com/Tomato6966/claude-code-i18n-application-translation#configuration
+app:
+  name: Pedalo
+  description: a web app to rent bikes by the hour in the city
+  audience: commuters and tourists who read it on their phone, often standing next to a bike
+  keep: []
+  rules: []
+source: en
+output: ../public/locales
+indent: 2
+placeholders: double
+languages:
+  en:
+    file: en.json
+    name: English
+    native: English
+  de:
+    file: de.json
+    name: German
+    native: Deutsch
+  es:
+    file: es.json
+    name: Spanish
+    native: Español
+  ja:
+    file: ja.json
+    name: Japanese
+    native: 日本語
+  ar:
+    file: ar.json
+    name: Arabic
+    native: العربية
+    rtl: true

@@ -1,0 +1,16 @@
+title:
+  source: c15bc6b7
+  state: machine
+  value: 利用終了
+summary:
+  source: c686de48
+  state: machine
+  value: 走行距離 <b>{{distance}}km</b>、利用時間{{minutes}}分。料金は{{price}}です。
+lock:
+  source: 6c04819d
+  state: machine
+  value: ランプが緑に変わるまで、自転車をラックに差し込んでください。
+report:
+  source: a6acfb2d
+  state: machine
+  value: 自転車に故障がありますか？ご連絡ください。

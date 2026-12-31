@@ -1,0 +1,3 @@
+name: Monthly pass
+price: "{{price}} a month, first 30 minutes of every ride included"
+cancel: Cancel any time. Your pass runs until {{date}}.

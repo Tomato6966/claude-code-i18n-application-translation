@@ -1,0 +1,12 @@
+name:
+  source: e628df1c
+  state: machine
+  value: 月額パス
+price:
+  source: eb252b22
+  state: machine
+  value: 月額{{price}}、各利用の最初の30分は無料
+cancel:
+  source: eccf31e9
+  state: machine
+  value: いつでも解約できます。月額パスは{{date}}まで利用できます。

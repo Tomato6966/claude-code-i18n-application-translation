@@ -1,0 +1,16 @@
+title:
+  source: 8f47bd0f
+  state: machine
+  value: 自転車を解錠
+scan:
+  source: 8f546bb5
+  state: machine
+  value: ハンドルのQRコードを読み取るか、自転車番号を入力してください。
+button:
+  source: 4ac709aa
+  state: machine
+  value: 解錠する
+failed:
+  source: c79c049b
+  state: machine
+  value: 自転車{{number}}を解錠できませんでした。もう一度試すか、別の自転車をご利用ください。

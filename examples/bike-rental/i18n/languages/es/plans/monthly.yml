@@ -1,0 +1,12 @@
+name:
+  source: e628df1c
+  state: machine
+  value: Pase mensual
+price:
+  source: eb252b22
+  state: machine
+  value: "{{price}} al mes, primeros 30 minutos de cada viaje incluidos"
+cancel:
+  source: eccf31e9
+  state: machine
+  value: Cancela cuando quieras. Tu pase sigue activo hasta el {{date}}.

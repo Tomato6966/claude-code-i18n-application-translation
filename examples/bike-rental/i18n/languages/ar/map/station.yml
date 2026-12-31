@@ -1,0 +1,20 @@
+free_one:
+  source: 06320ed2
+  state: machine
+  value: "الدراجة المتاحة: {{count}}"
+free_other:
+  source: dea63866
+  state: machine
+  value: "{{count}} دراجات متاحة"
+docks:
+  source: 54c7950e
+  state: machine
+  value: "{{count}} مواقف فارغة"
+empty:
+  source: 86e689d1
+  state: machine
+  value: لا توجد دراجات هنا حاليًا. المحطة التالية تبعد {{distance}}.
+closed:
+  source: 14e5dc7b
+  state: machine
+  value: المحطة مغلقة حتى {{time}}

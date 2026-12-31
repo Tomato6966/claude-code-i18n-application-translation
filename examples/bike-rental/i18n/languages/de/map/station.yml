@@ -1,0 +1,20 @@
+free_one:
+  source: 06320ed2
+  state: machine
+  value: "{{count}} Rad frei"
+free_other:
+  source: dea63866
+  state: machine
+  value: "{{count}} Räder frei"
+docks:
+  source: 54c7950e
+  state: machine
+  value: "{{count}} freie Docks"
+empty:
+  source: 86e689d1
+  state: machine
+  value: Hier sind gerade keine Räder verfügbar. Die nächste Station ist {{distance}} entfernt.
+closed:
+  source: 14e5dc7b
+  state: machine
+  value: Station geschlossen bis {{time}}

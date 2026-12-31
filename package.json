@@ -1,0 +1,65 @@
+{
+    "name": "claude-code-i18n-application-translation",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Translate the i18n files of your app with Claude Code, Codex, opencode or Antigravity, and review them in a local dashboard",
+    "license": "MIT",
+    "type": "module",
+    "main": "./index.ts",
+    "scripts": {
+        "status": "bun src/cli.ts status",
+        "check": "bun src/cli.ts check",
+        "build": "bun src/cli.ts build",
+        "import": "bun src/cli.ts import",
+        "apply": "bun src/cli.ts apply",
+        "translate": "bun src/cli.ts translate",
+        "queue": "bun src/cli.ts queue",
+        "next": "bun src/cli.ts next",
+        "all": "bun src/cli.ts all",
+        "test": "bun test tests/",
+        "typecheck": "tsc --noEmit",
+        "dashboard": "bun src/cli.ts dashboard",
+        "learn": "bun src/cli.ts learn"
+    },
+    "keywords": [
+        "i18n",
+        "l10n",
+        "localization",
+        "translation",
+        "ai-translation",
+        "claude-code",
+        "codex",
+        "opencode",
+        "antigravity",
+        "agent-skill",
+        "i18next",
+        "next-intl",
+        "vue-i18n",
+        "yaml"
+    ],
+    "dependencies": {
+        "yaml": "^2.9.1"
+    },
+    "devDependencies": {
+        "@types/bun": "latest",
+        "typescript": "^5"
+    },
+    "author": "Tomato6966",
+    "homepage": "https://github.com/Tomato6966/claude-code-i18n-application-translation#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Tomato6966/claude-code-i18n-application-translation.git"
+    },
+    "bugs": "https://github.com/Tomato6966/claude-code-i18n-application-translation/issues",
+    "bin": {
+        "i18n-translate": "src/cli.ts"
+    },
+    "files": [
+        "src",
+        "index.ts",
+        "skills"
+    ],
+    "engines": {
+        "bun": ">=1.2"
+    }
+}

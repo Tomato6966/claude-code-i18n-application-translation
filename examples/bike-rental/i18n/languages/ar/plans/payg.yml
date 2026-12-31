@@ -1,0 +1,8 @@
+name:
+  source: 0ee0cdef
+  state: machine
+  value: الدفع حسب الاستخدام
+price:
+  source: bcf0fbc3
+  state: machine
+  value: "{{price}} عن كل نصف ساعة أو جزء منها"

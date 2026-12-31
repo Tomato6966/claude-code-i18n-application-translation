@@ -1,0 +1,8 @@
+name:
+  source: 0ee0cdef
+  state: machine
+  value: 都度払い
+price:
+  source: bcf0fbc3
+  state: machine
+  value: 30分ごと{{price}}（30分未満は切り上げ）

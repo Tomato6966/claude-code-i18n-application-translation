@@ -1,0 +1,20 @@
+free_one:
+  source: 06320ed2
+  state: machine
+  value: 空き自転車{{count}}台
+free_other:
+  source: dea63866
+  state: machine
+  value: 空き自転車{{count}}台
+docks:
+  source: 54c7950e
+  state: machine
+  value: 空きラック{{count}}台分
+empty:
+  source: 86e689d1
+  state: machine
+  value: このポートに自転車はありません。次のポートまで{{distance}}です。
+closed:
+  source: 14e5dc7b
+  state: machine
+  value: ポート閉鎖中（{{time}}まで）

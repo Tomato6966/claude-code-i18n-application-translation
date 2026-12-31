@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "map": "Mapa",
+    "rides": "Mis viajes",
+    "plans": "Planes",
+    "help": "Ayuda"
+  },
+  "map": {
+    "search": "¿Desde dónde quieres empezar?",
+    "station": {
+      "free_one": "{{count}} bici libre",
+      "free_other": "{{count}} bicis libres",
+      "docks": "{{count}} anclajes libres",
+      "empty": "No hay bicis aquí ahora mismo. La siguiente estación está a {{distance}}.",
+      "closed": "Estación cerrada hasta las {{time}}"
+    },
+    "reserve": "Reservar 10 min"
+  },
+  "ride": {
+    "unlock": {
+      "title": "Desbloquear tu bici",
+      "scan": "Escanea el código del manillar o escribe el número de bici.",
+      "button": "Desbloquear",
+      "failed": "La bici n.º {{number}} no se ha abierto. Inténtalo de nuevo o coge otra."
+    },
+    "active": {
+      "title": "Estás en viaje",
+      "time": "{{minutes}} min hasta ahora",
+      "pause": "Pausar viaje",
+      "note": "El tiempo sigue corriendo durante la pausa."
+    },
+    "end": {
+      "title": "Viaje terminado",
+      "summary": "<b>{{distance}} km</b> en {{minutes}} min. Has pagado {{price}}.",
+      "lock": "Empuja la bici en un anclaje hasta que la luz se ponga verde.",
+      "report": "¿Algo roto? Cuéntanoslo"
+    }
+  },
+  "plans": {
+    "title": "Elige un plan",
+    "payg": {
+      "name": "Pago por uso",
+      "price": "{{price}} por cada media hora iniciada"
+    },
+    "monthly": {
+      "name": "Pase mensual",
+      "price": "{{price}} al mes, primeros 30 minutos de cada viaje incluidos",
+      "cancel": "Cancela cuando quieras. Tu pase sigue activo hasta el {{date}}."
+    }
+  },
+  "errors": {
+    "card": "Tu tarjeta fue rechazada. No se ha cobrado nada.",
+    "offline": "Sin conexión. Enviaremos esto en cuanto vuelvas a tener conexión.",
+    "location": "Activa la ubicación para ver las estaciones cerca de ti."
+  }
+}

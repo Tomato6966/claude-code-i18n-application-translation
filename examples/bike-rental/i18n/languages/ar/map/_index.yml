@@ -1,0 +1,8 @@
+search:
+  source: bf614863
+  state: machine
+  value: من أين تريد أن تبدأ؟
+reserve:
+  source: dab60765
+  state: machine
+  value: احجز لمدة 10 دقائق

@@ -1,0 +1,12 @@
+name:
+  source: e628df1c
+  state: machine
+  value: Monatsabo
+price:
+  source: eb252b22
+  state: machine
+  value: "{{price}} im Monat, die ersten 30 Minuten jeder Fahrt sind inklusive"
+cancel:
+  source: eccf31e9
+  state: machine
+  value: Jederzeit kündbar. Dein Abo läuft bis {{date}}.

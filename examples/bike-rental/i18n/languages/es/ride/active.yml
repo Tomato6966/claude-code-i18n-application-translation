@@ -1,0 +1,16 @@
+title:
+  source: d617e680
+  state: machine
+  value: Estás en viaje
+time:
+  source: "82755263"
+  state: machine
+  value: "{{minutes}} min hasta ahora"
+pause:
+  source: 2f79e737
+  state: machine
+  value: Pausar viaje
+note:
+  source: 5681cf19
+  state: machine
+  value: El tiempo sigue corriendo durante la pausa.

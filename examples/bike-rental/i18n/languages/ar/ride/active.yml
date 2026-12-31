@@ -1,0 +1,16 @@
+title:
+  source: d617e680
+  state: machine
+  value: أنت تقود الدراجة الآن
+time:
+  source: "82755263"
+  state: machine
+  value: "المدة حتى الآن بالدقائق: {{minutes}}"
+pause:
+  source: 2f79e737
+  state: machine
+  value: إيقاف مؤقت
+note:
+  source: 5681cf19
+  state: machine
+  value: يستمر احتساب الوقت أثناء الإيقاف المؤقت.
