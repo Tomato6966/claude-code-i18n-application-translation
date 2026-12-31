@@ -1,6 +1,6 @@
 {
     "name": "i18n-translate",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Translate the JSON language files of your app with a small, cheap model, check them, and review them in a local dashboard",
     "author": {
         "name": "Tomato6966",

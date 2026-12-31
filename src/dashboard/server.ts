@@ -12,11 +12,13 @@ import { fingerprint, languageDir, listDataFiles, loadSource, loadTranslations, 
 import { keyToFile } from "../keys";
 import { isRunning } from "../orchestrate";
 import { checkText, lengthLimit } from "../syntax";
+import page from "./page.html" with { type: "text" };
 import { loadGuide, parseGuide } from "../translate/glossary";
 import { groupOf, readGroups } from "../translate/learn";
 import type { EntryStatus, SourceEntry, TranslationConfig } from "../types";
 
-const PAGE = path.join(import.meta.dirname, "page.html");
+// Imported as text, so the tool also works as one bundled file.
+const PAGE = page as unknown as string;
 
 /** A mistake of the person or a conflict: shown on the page, not logged. */
 class Refused extends Error {
@@ -219,7 +221,7 @@ export async function handle(request: Request, load: () => TranslationConfig): P
     const url = new URL(request.url);
     try {
         if (request.method === "GET" && url.pathname === "/")
-            return new Response(fs.readFileSync(PAGE, "utf8"), {
+            return new Response(PAGE, {
                 headers: {
                     ...HEADERS,
                     "Content-Type": "text/html; charset=utf-8",

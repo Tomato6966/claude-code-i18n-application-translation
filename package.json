@@ -1,6 +1,6 @@
 {
     "name": "claude-code-i18n-application-translation",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "private": true,
     "description": "Translate the i18n files of your app with Claude Code, Codex, opencode or Antigravity, and review them in a local dashboard",
     "license": "MIT",
@@ -19,7 +19,8 @@
         "test": "bun test tests/",
         "typecheck": "tsc --noEmit",
         "dashboard": "bun src/cli.ts dashboard",
-        "learn": "bun src/cli.ts learn"
+        "learn": "bun src/cli.ts learn",
+        "pack": "bun scripts/pack-skill.ts"
     },
     "keywords": [
         "i18n",
