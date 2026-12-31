@@ -80,7 +80,7 @@ export const translateSystem = (rules: TextRules, name: string, guide: LanguageG
 
 You get a JSON list of texts from one part of the app; "en" is the source text. "key" shows where a text is used: ${whereUsed(rules)}. Read the whole list first, so texts that belong together use the same words.
 
-Write each text the way a native speaker would have written it for this app. Translate the meaning, not word by word. The source text may contain mistakes: work out what is meant. If an item has "problems", your earlier "translation" was rejected; fix exactly those problems. If an item has "earlier", that is an existing translation, possibly of an older source text: keep its wording where it is still right, sounds natural and follows the style guide and the fixed terms; otherwise write it anew.
+Write each text the way a native speaker would have written it for this app. Translate the meaning, not word by word. The source text may contain mistakes: work out what is meant. If an item has "problems", your earlier "translation" was rejected; fix exactly those problems. When a person asked for a change, the new text must follow it and differ from the old one. If an item has "earlier", that is an existing translation, possibly of an older source text: keep its wording where it is still right, sounds natural and follows the style guide and the fixed terms; otherwise write it anew.
 
 ${formatRules(rules)}
 

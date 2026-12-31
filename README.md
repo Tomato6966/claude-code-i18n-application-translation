@@ -9,7 +9,7 @@ It connects to the JSON language files of your app (i18next, next-intl, vue-i18n
 missing or outdated, and checks every variable. It runs with **Claude Code, Codex, opencode or Antigravity** and their own
 sign-in, so you need no API key and no translation service.
 
-![The dashboard shows how much of each language is translated and approved](docs/dashboard-overview.png)
+![One prompt sets up the app and translates 96 texts. In the dashboard a text is approved, another gets a comment, and the AI follows it](docs/demo.gif)
 
 ## Install with AI
 
@@ -74,6 +74,8 @@ style guide. Approved texts are only replaced when the source text changes or yo
 Your app keeps loading the same JSON files as before.
 
 ## Review in the dashboard
+
+![The dashboard shows how much of each language is translated and approved](docs/dashboard-overview.png)
 
 ![Source text and translation side by side, with buttons to approve, comment and explain](docs/dashboard-review.png)
 

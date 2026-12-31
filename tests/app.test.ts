@@ -126,6 +126,23 @@ describe("feedback", () => {
         expect(loadTranslations(config, "de").get("cart.title")!.value).toStartWith("Neu");
     });
 
+    test("a comment is not lost when the model returns the old text", async () => {
+        const config = project(files);
+        setFeedback(config, "de", "cart.title", "shorter");
+        let calls = 0;
+        const answer = (title: () => string): AskModel => async ({ prompt }) => {
+            const items = JSON.parse(prompt) as { id: number; en: string }[];
+            return { data: { translations: items.map(({ id, en }) => ({ id, value: en === "Cart" ? title() : "Leer" })) }, cost: 0 };
+        };
+        const stubborn = await translate(config, answer(() => "Karren"));
+        expect(stubborn.failed[0]!.remarks.join()).toContain("shorter");
+        expect(readFeedback(config, "de")).toEqual({ "cart.title": "shorter" });
+
+        await translate(config, answer(() => (calls++ ? "Korb" : "Karren")));
+        expect(loadTranslations(config, "de").get("cart.title")!.value).toBe("Korb");
+        expect(readFeedback(config, "de")).toEqual({});
+    });
+
     test("an edit made during the run wins", async () => {
         const config = project(files);
         await translate(config, async ({ prompt }) => {

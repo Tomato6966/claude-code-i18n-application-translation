@@ -149,7 +149,7 @@ async function showOverview() {
                 el("div", { className: "small" }, `${done} % translated, ${counts.reviewed} approved`,
                     (comments || running) && el("div", { className: "warning" }, running ? "a run is working on it" : `${number(comments, "comment")} for the next run`)));
         })),
-        open > 0 && command(`${CLI} all`, `Open: ${number(open, "text")}. To translate:`)
+        ...(open ? [command(`${CLI} all`, `Open: ${number(open, "text")}. To translate:`)] : [])
     );
 }
 

@@ -180,12 +180,14 @@ export async function translateBatch(
         a.errors.length < b.errors.length ||
         (a.errors.length === b.errors.length && a.warnings.length < b.warnings.length);
 
+    const wishFor = (id: number) => options.feedback?.[batch[id]![0]];
+
     // Existing translations that need a fix start like a rejected answer: with their problems.
     let open = batch.map((entry, id) => {
         const translation = options.broken?.get(entry[0]);
         if (translation === undefined) return item(id);
         const { errors, warnings } = remarksFor(entry, translation);
-        const wish = options.feedback?.[entry[0]];
+        const wish = wishFor(id);
         return {
             ...item(id),
             translation,
@@ -204,6 +206,10 @@ export async function translateBatch(
             }
             const value = keepOuterSpace(batch[id]![1].text, answer);
             const draft = { value, ...remarksFor(batch[id]!, value) };
+            const wish = wishFor(id);
+            // The same text again is no answer to a comment. Without this the comment would be lost.
+            if (wish && value === options.broken?.get(batch[id]![0]))
+                draft.errors.push(`you returned the old text; a person asked for this change: ${wish}`);
             if (better(draft, best.get(id))) best.set(id, draft);
             const problems = [...draft.errors, ...draft.warnings];
             if (problems.length) next.push({ ...item(id), translation: value, problems });
@@ -224,7 +230,8 @@ export async function translateBatch(
             const value = keepOuterSpace(batch[id]![1].text, answer);
             const draft = { value, ...remarksFor(batch[id]!, value) };
             // The editor may improve wording but never add a problem the checks can see.
-            if (value === before.value || draft.errors.length || draft.warnings.length > before.warnings.length) continue;
+            const undoesWish = wishFor(id) && value === options.broken?.get(batch[id]![0]);
+            if (value === before.value || undoesWish || draft.errors.length || draft.warnings.length > before.warnings.length) continue;
             best.set(id, draft);
             edited.add(id);
         }
