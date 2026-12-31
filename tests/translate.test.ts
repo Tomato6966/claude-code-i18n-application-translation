@@ -16,7 +16,7 @@ patterns:
 );
 
 const rules: TextRules = {
-    app: { name: "Mivator", description: "a Discord bot", keep: ["Discord"], rules: [] },
+    app: { name: "Robo", description: "a Discord bot", keep: ["Discord"], rules: [] },
     placeholders: "single",
     markup: "discord",
 };

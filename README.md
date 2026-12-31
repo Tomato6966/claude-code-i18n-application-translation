@@ -11,9 +11,21 @@ sign-in, so you need no API key and no translation service.
 
 ![The dashboard shows how much of each language is translated and approved](docs/dashboard-overview.png)
 
-Built for and used by [Mivator](https://mivator.com), a Discord bot with about 3,600 texts in 43 languages.
+## Install with AI
 
-## Quick start
+Paste this into your AI tool, in the folder of your app. It sets up everything and asks you when needed:
+
+```text
+Set up AI translation for this app.
+Read https://raw.githubusercontent.com/Tomato6966/claude-code-i18n-application-translation/main/INSTALL_WITH_AI.md
+and follow the part "Instructions for the AI" step by step.
+Ask me before you install a program or start a large translation.
+Languages: German, French, Japanese
+```
+
+[INSTALL_WITH_AI.md](INSTALL_WITH_AI.md) explains what happens and has more prompts for daily use.
+
+## Quick start by hand
 
 You need [Bun](https://bun.sh) and one of the four AI tools. In the folder of your app:
 
@@ -42,7 +54,7 @@ history. Change one sentence, and one sentence is translated.
 
 | Measured with Claude Haiku 5.5, list prices | Cost |
 | --- | --- |
-| 3,600 texts into one language (Mivator) | about $0.60 |
+| 3,600 texts into one language | about $0.60 |
 | 32 texts into 4 languages, with style guides and terms ([example](examples/bike-rental)) | $0.17, in 54 seconds |
 | One text again after a comment | $0.001 |
 
@@ -163,7 +175,7 @@ Describe your app well: this improves the translations more than any other setti
 
 | `engine` | Program | Model without `model` | Tested |
 | --- | --- | --- | --- |
-| `claude` | `claude` | Haiku 5.5 for texts, Sonnet 5.6 for style guides | Yes, with all Mivator languages |
+| `claude` | `claude` | Haiku 5.5 for texts, Sonnet 5.6 for style guides | Yes, with 3,600 texts in 39 languages |
 | `antigravity` | `agy` | Default of the tool | Yes, with a real translation |
 | `opencode` | `opencode` | Default of the tool, also local models | Program tested with a stand-in model |
 | `codex` | `codex` | Default of the tool | Only up to the sign-in. Please report how it works for you |

@@ -1,6 +1,6 @@
 # Working on this repository
 
-Read `README.md` first. The skill that users install is `skills/i18n-translate/SKILL.md`: keep it in line with the commands.
+Read `README.md` first. The skill that users install is `skills/i18n-translate/SKILL.md`: keep it and `INSTALL_WITH_AI.md` in line with the commands.
 
 - Plain language in all texts and documents: short sentences, everyday words.
 - After code changes: `bun run typecheck` and `bun run test`. After changes to the example: `bun ../../src/cli.ts check` in it.

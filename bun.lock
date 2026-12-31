@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "mivator-translations",
+      "name": "claude-code-i18n-application-translation",
       "dependencies": {
         "yaml": "^2.9.1",
       },
