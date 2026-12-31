@@ -90,7 +90,7 @@ function findingsFor(config: TranslationConfig, source: Map<string, SourceEntry>
         else {
             // An outdated text was not made from this English text, so style differences say nothing about it.
             const outdated = statusOf(entry, translation) === "outdated";
-            const issues = checkText(config, key, entry, translation.value);
+            const issues = checkText(config, key, entry, translation.value, code);
             for (const message of guide.lint(translation.value))
                 issues.push({ key, code: "wording", level: "warning", message });
             findings.push(...issues.filter(issue => !outdated || issue.level === "error").map(at));

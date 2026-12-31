@@ -123,6 +123,8 @@ export async function translateBatch(
     batch: Entry[],
     options: {
         name: string;
+        /** Language code: it decides which plural forms are needed. */
+        code?: string;
         /** What the app is and how its texts look. */
         rules: TextRules;
         /** What the texts of this batch are for. */
@@ -142,7 +144,7 @@ export async function translateBatch(
     let cost = 0;
 
     const remarksFor = ([key, source]: Entry, value: string) => {
-        const issues = checkText(rules, key, source, value);
+        const issues = checkText(rules, key, source, value, options.code);
         return {
             errors: issues.filter(issue => issue.level === "error").map(issue => issue.message),
             warnings: [
@@ -293,7 +295,7 @@ export async function translateLanguage(config: TranslationConfig, code: string,
         }
         if (status === "outdated") earlier.set(key, translation.value);
         if (!run.fix || status !== "machine") continue;
-        if (checkText(config, key, entry, translation.value).length || guide.lint(translation.value).length)
+        if (checkText(config, key, entry, translation.value, code).length || guide.lint(translation.value).length)
             broken.set(key, translation.value);
     }
     const pending = [...source]
@@ -311,7 +313,7 @@ export async function translateLanguage(config: TranslationConfig, code: string,
         for (let batch = batches.shift(); batch && !result.stopped; batch = batches.shift()) {
             try {
                 const outcome = await translateBatch(batch, {
-                    ...{ name, guide, ask: run.ask, review: run.review, broken, earlier, feedback },
+                    ...{ name, code, guide, ask: run.ask, review: run.review, broken, earlier, feedback },
                     rules: config,
                     context: groups[groupOf(groups, keyToFile(batch[0]![0]).file) ?? ""]?.context,
                 });

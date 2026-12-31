@@ -187,7 +187,7 @@ export async function runLanguage(config: TranslationConfig, code: string, optio
     const left = openKeys(config, source, code, options.imported);
     const broken = [...translations].filter(([key, { value }]) => {
         const entry = source.get(key);
-        return entry && checkText(config, key, entry, value).some(issue => issue.level === "error");
+        return entry && checkText(config, key, entry, value, code).some(issue => issue.level === "error");
     });
     summary.failed = left.length + broken.length;
     fs.mkdirSync(runsDir(config), { recursive: true });

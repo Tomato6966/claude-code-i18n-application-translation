@@ -34,7 +34,7 @@ export const ANSWER_SCHEMA = {
 const VARIABLE_RULES: Record<Placeholders, string> = {
     single: "Keep every {variable} exactly as written and use each one as often as the source text does. You may move it to where the sentence needs it.",
     double: "Keep every {{variable}} and $t(reference) exactly as written and use each one as often as the source text does. You may move it to where the sentence needs it.",
-    icu: "The texts are ICU messages. Keep every {variable} exactly as written. In {count, plural, ...} and {x, select, ...} keep the variable, the keyword, # and the select options; translate only the words inside the inner braces. Use exactly the plural forms (zero, one, two, few, many, other) that your language needs; `other` is always required.",
+    icu: "The texts are ICU messages. Keep every {variable} exactly as written. In {count, plural, ...} and {x, select, ...} keep the variable, the keyword, # and the select options; translate only the words inside the inner braces. Use exactly the plural forms (zero, one, two, few, many, other) that your language needs; `other` is always required. Every form keeps the # and the variables and tags of the source text.",
     percent: "Keep every placeholder such as %s, %d, %1$s, %(name)s and %{name} exactly as written and use each one as often as the source text does. Keep unnumbered ones (%s, %d) in the same order.",
 };
 

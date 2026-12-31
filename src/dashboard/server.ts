@@ -92,7 +92,7 @@ const readGuideFile = (config: TranslationConfig, code: string, name: string): s
 };
 
 const issuesOf = (config: TranslationConfig, code: string, key: string, entry: SourceEntry, value: string) => [
-    ...checkText(config, key, entry, value).map(({ level, message }) => ({ level, message })),
+    ...checkText(config, key, entry, value, code).map(({ level, message }) => ({ level, message })),
     ...loadGuide(config, code).lint(value).map(message => ({ level: "warning" as const, message })),
 ];
 
@@ -107,7 +107,7 @@ export function language(config: TranslationConfig, code: string) {
         const group = groupOf(groups, file) ?? file.replace(/\.yml$/, "").replace(/\/_index$/, "");
         const issues = translation
             ? [
-                  ...checkText(config, key, entry, translation.value).map(({ level, message }) => ({ level, message })),
+                  ...checkText(config, key, entry, translation.value, code).map(({ level, message }) => ({ level, message })),
                   ...guide.lint(translation.value).map(message => ({ level: "warning" as const, message })),
               ]
             : [];

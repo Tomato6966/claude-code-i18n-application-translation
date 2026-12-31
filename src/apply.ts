@@ -48,7 +48,7 @@ export function applySuggestions(config: TranslationConfig, suggestions: Suggest
             if (!entry) skip(key, "the text no longer exists");
             else if (fingerprint(entry.text) !== source) skip(key, "the English text has changed since");
             else {
-                const errors = checkText(config, key, entry, value).filter(issue => issue.level === "error");
+                const errors = checkText(config, key, entry, value, language).filter(issue => issue.level === "error");
                 if (errors.length) skip(key, errors.map(issue => issue.message).join("; "));
                 else {
                     translations.set(key, { value, source, state: "reviewed" });

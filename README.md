@@ -189,7 +189,8 @@ does not allow that.
 
 - Source files must be JSON with groups and texts. Lists, numbers and keys with spaces or other special signs are not supported.
 - Plural forms in separate keys (`item_one`, `item_other`) are translated one by one. Languages with more forms, such as Russian
-  or Arabic, need the additional keys (`item_few`, `item_many`) in the source file. With ICU messages the AI is told to add them.
+  or Arabic, need the additional keys (`item_few`, `item_many`) in the source file. With ICU messages the AI adds them,
+  and `check` reports missing ones.
 - AI translations read well, but they are not checked by native speakers. Have important texts reviewed.
 - Your source texts are sent to the provider of the AI tool you choose.
 
