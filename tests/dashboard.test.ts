@@ -37,10 +37,12 @@ describe("dashboard", () => {
     test("saves a correction as reviewed and writes the JSON file", async () => {
         const { config, call } = site();
         writeLanguage(config, "de");
+        expect(overview(config).languages[0]!.counts).toMatchObject({ machine: 1, reviewed: 0 });
         const response = await call("/api/save", edit);
         expect(response.status).toBe(200);
         expect(loadTranslations(config, "de").get("cart.title")).toMatchObject({ value: "Hey {name}", state: "reviewed" });
         expect(read(config.dir, "out/de.json")).toContain("Hey {name}");
+        expect(overview(config).languages[0]!.counts).toMatchObject({ machine: 0, reviewed: 1 });
     });
 
     test("leaves a JSON file alone that somebody edited by hand", async () => {

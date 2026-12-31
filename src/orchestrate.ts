@@ -62,6 +62,9 @@ const claimedBy = (config: TranslationConfig, code: string): number | undefined 
     return pid && isAlive(pid) ? pid : undefined;
 };
 
+/** True while a run works on the language. */
+export const isRunning = (config: TranslationConfig, code: string): boolean => claimedBy(config, code) !== undefined;
+
 /** Reserves a language for this process, so two runs never work on the same one. */
 export function claim(config: TranslationConfig, code: string): boolean {
     if (claimedBy(config, code) !== undefined) return false;

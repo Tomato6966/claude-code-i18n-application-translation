@@ -8,9 +8,9 @@ import { parse } from "yaml";
 import { isUpToDate, writeLanguage } from "../build";
 import { translatedCodes } from "../config";
 import { readFeedback, setFeedback } from "../feedback";
-import { fingerprint, languageDir, loadSource, loadTranslations, saveSource, saveTranslations, statusOf } from "../format";
+import { fingerprint, languageDir, listDataFiles, loadSource, loadTranslations, saveSource, saveTranslations, statusOf } from "../format";
 import { keyToFile } from "../keys";
-import { readQueue } from "../orchestrate";
+import { isRunning } from "../orchestrate";
 import { checkText, lengthLimit } from "../syntax";
 import { loadGuide, parseGuide } from "../translate/glossary";
 import { groupOf, readGroups } from "../translate/learn";
@@ -47,15 +47,41 @@ const entryOf = (source: Map<string, SourceEntry>, key: string): SourceEntry => 
     return entry;
 };
 
+type Counts = Record<EntryStatus, number>;
+
+/** Changes whenever a file of the language is written, added or removed. */
+const stampOf = (config: TranslationConfig, code: string): string => {
+    const root = languageDir(config, code);
+    return listDataFiles(config, code)
+        .map(file => {
+            const { mtimeMs, size } = fs.statSync(path.join(root, file));
+            return `${file}:${mtimeMs}:${size}`;
+        })
+        .join("\n");
+};
+
+const counted = new Map<string, { stamp: string; counts: Counts }>();
+
+/** Reading 40 languages takes seconds, so only changed ones are read again. */
+function countStatuses(config: TranslationConfig, source: Map<string, SourceEntry>, sourceStamp: string, code: string): Counts {
+    const folder = languageDir(config, code);
+    const stamp = `${sourceStamp}\n\n${stampOf(config, code)}`;
+    const known = counted.get(folder);
+    if (known?.stamp === stamp) return known.counts;
+    const translations = loadTranslations(config, code);
+    const counts: Counts = { missing: 0, outdated: 0, imported: 0, machine: 0, reviewed: 0 };
+    for (const [key, entry] of source) counts[statusOf(entry, translations.get(key))]++;
+    counted.set(folder, { stamp, counts });
+    return counts;
+}
+
 export function overview(config: TranslationConfig) {
     const source = loadSource(config);
-    const running = new Set(readQueue(config).running);
+    const sourceStamp = stampOf(config, config.source);
     const languages = translatedCodes(config).map(code => {
-        const translations = loadTranslations(config, code);
-        const counts: Record<EntryStatus, number> = { missing: 0, outdated: 0, imported: 0, machine: 0, reviewed: 0 };
-        for (const [key, entry] of source) counts[statusOf(entry, translations.get(key))]++;
+        const counts = countStatuses(config, source, sourceStamp, code);
         const { name, native, flag } = config.languages[code]!;
-        return { code, name, native, flag, counts, comments: Object.keys(readFeedback(config, code)).length, running: running.has(code) };
+        return { code, name, native, flag, counts, comments: Object.keys(readFeedback(config, code)).length, running: isRunning(config, code) };
     });
     return { app: config.app.name, source: config.languages[config.source]!.name, texts: source.size, languages };
 }
